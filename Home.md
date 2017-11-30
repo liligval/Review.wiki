@@ -1,3 +1,1 @@
-As part of the improvement of my team relations and communication I have tried to be more detailed on the information that I provide  when I need to collaborate with someone. I can say I know it from facts, because I've been receiving positive feedback from several people on the team and also from people on business (as Joe, Deryl, Adam, Keith, ect.. ) 
-In the past year I increased a lot the number of task that I worked doing BA work.  I tried to be involved with the business in general, and ask questions to improve my knowledge, so far I'm really happy on how I'm doing and I would like to do more to continue growing. I have received good feedback from all the people that I have had the opportunity to work on.
 
